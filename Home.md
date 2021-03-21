@@ -1,5 +1,5 @@
 # Functions used in opencontrol code
-Ordering in totally random up to now (by apparition to be honnest... alphabetically ordered ToBeDone)
+Ordering in random (by function call apparition...)
 * [setupPinMode()](setupPinMode())
 * [setupDigitalWrites()](setupDigitalWrites())
 * [setupLCD()](setupLCD())
