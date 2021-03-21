@@ -3,3 +3,6 @@
 * This function will return **sum **byte which is the sum of arri[]
 
 ### Called by:
+* [setRegisterArray()](setRegisterArray())
+* [setRegisterLed()](setRegisterLed())
+* [setDisplay()](setDisplay())
