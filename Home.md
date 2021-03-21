@@ -4,5 +4,13 @@ Ordering in totally random up to now (by apparition to be honnest... alphabetica
 * [setupDigitalWrites()](setupDigitalWrites())
 * [setupLCD()](setupLCD())
 * [setupRegisters()](setupRegisters())
+* [debouncePtt()](debouncePtt())
+* [triggerPttWorkflow()](triggerPttWorkflow())
+* [receiving()](receiving())
+* setRxSetup()
+* setBevSetup()
+* getPressedButton()
+* [switchArrow()](switchArrow())
+
 * [setDisplay()](setDisplay())
 * [setLabels()](setLabels())
