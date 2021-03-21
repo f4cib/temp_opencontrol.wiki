@@ -8,3 +8,9 @@
 ### There is an option depending on isInRelayInvertMode boolean to deal with positive or negative command for relays
 
 ### Called by:
+* [setupRegisters()](setupRegisters())
+* loop()
+* [setDisplayAndRelays()](setDisplayAndRelays())
+* [setBevDisplayAndRelays()](setBevDisplayAndRelays())
+* [pttTriggerTX()](pttTriggerTX())
+* [setRxSetup()](setRxSetup())
