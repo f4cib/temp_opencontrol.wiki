@@ -6,3 +6,5 @@
 * call [displayGreetings()](displayGreetings())
 * call [displayMain()](displayMain())
 * call [setLabels()](setLabels()) with (registersRxLed, false)
+### Called by:
+* setup()
