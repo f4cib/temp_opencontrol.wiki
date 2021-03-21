@@ -21,6 +21,5 @@ Ordering in totally random up to now (by apparition to be honnest... alphabetica
 * [resetDisplay()](resetDisplay())
 * [displayGreetings()](displayGreetings())
 * [clearLabels()](clearLabels())
-
-* [setDisplay()](setDisplay())
 * [setLabels()](setLabels())
+* [setDisplay()](setDisplay())
