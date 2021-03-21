@@ -3,3 +3,9 @@
 * mode == 0 Rx
 * mode == 1 Tx
 ### Called by:
+* [setDisplay()](setDisplay())
+* [setDisplayAndRelays()](setDisplayAndRelays())
+* [setBevDisplayAndRelays()](setBevDisplayAndRelays())
+* [triggerPttWorkflow()](triggerPttWorkflow())
+* [setRxSetup()](setRxSetup())
+* [setBevSetup()](setBevSetup())
