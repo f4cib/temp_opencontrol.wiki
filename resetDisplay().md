@@ -6,3 +6,6 @@
 * sets cursor to (0, 0) (same as lcd.home() ?)
 
 ### Called by:
+* [displayVersion()](displayVersion())
+* [displayGreetings()](displayGreetings())
+* [displayMain()](displayMain())
