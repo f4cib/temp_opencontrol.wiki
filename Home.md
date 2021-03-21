@@ -1,1 +1,3 @@
-Welcome to the temp_opencontrol wiki!
+# Functions used in opencontrol code
+* setDisplay()
+* [setLabels()](setLabels())
