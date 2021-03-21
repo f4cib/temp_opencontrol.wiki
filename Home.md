@@ -23,3 +23,4 @@ Ordering in totally random up to now (by apparition to be honnest... alphabetica
 * [clearLabels()](clearLabels())
 * [setLabels()](setLabels())
 * [setDisplay()](setDisplay())
+* [writeBevRelayRegister()](writeBevRelayRegister())
