@@ -3,5 +3,5 @@
 * delay PTT by calling [myDelay()](myDelay()) then set to HIGH ptt_OutPin
 
 ### Called by:
-* [debouncePtt()](debouncePtt())
+* loop()
 * [setInterruptTxMode()](setInterruptTxMode())
