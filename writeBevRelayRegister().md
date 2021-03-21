@@ -3,3 +3,5 @@
 * fills MSB first tempRegisters[] with registers[] (not necessary as it nos used later in the function)
 * writes MSB first registers[] on I2C bus
 ### Called by:
+* [setBevDisplayAndRelays()](setBevDisplayAndRelays())
+* [setBevSetup()](setBevSetup())
