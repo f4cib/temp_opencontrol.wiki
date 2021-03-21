@@ -20,7 +20,7 @@ Ordering in totally random up to now (by apparition to be honnest... alphabetica
 * [displayVersion()](displayVersion())
 * [resetDisplay()](resetDisplay())
 * [displayGreetings()](displayGreetings())
-* any
+* [clearLabels()](clearLabels())
 
 * [setDisplay()](setDisplay())
 * [setLabels()](setLabels())
