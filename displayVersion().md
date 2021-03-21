@@ -1,0 +1,2 @@
+# void displayVersion()
+## calls [resetDisplay()](resetDisplay()) then prints version info and program authors credits
