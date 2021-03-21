@@ -7,3 +7,5 @@
 * call [writeRelayRegister()](writeRelayRegister()) with registersTxRelays[] or registersRxRelays[]
 
 ### Called by:
+* loop()
+* [webServer()](webServer())
