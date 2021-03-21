@@ -14,5 +14,8 @@ If inTxEditMode is false:
 * * // 3 Antenne Tx#2 80M dipôle (S3:OFF ; S4:ON ; S5:ON ; S6:ON ; S7:OFF ; S8:OFF)
 * * // 4 Antenne Tx#2 40M-6M verticale R8 (S3:OFF ; S4:ON ; S5:ON ; S6:ON ; S7 ON ; S8:OFF)
 * * // 5 Antenne Tx#2 30M-10M quad (S3:OFF ; S4:ON ; S5:ON ; S6:ON ; S7:ON ; S8:ON)
-* * // 6 Antenne Beverage (S3:ON ; S4:OFF ; S5:OFF ; S6:OFF ; S7:OFF ; S8:OFF)
+* * // 6 Antenne Beverage (S3:ON ; S4:OFF ; S5:OFF ; S6:OFF ; S7:OFF ; S8:OFF) **not available in inTxEditMode** 
+
+### Called by:
+* loop()
  
