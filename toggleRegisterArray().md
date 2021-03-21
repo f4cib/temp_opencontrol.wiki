@@ -3,3 +3,5 @@
 * update regA[] to v1
 
 ### Called by:
+* loop()
+* [setRegisterArray()](setRegisterArray())
