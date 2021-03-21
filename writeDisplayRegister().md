@@ -3,3 +3,10 @@
 * update registersDisplay[] with regA[] values
 
 ### Called by:
+* [setupRegisters()](setupRegisters())
+* loop()
+* [setDisplayAndRelays()](setDisplayAndRelays())
+* [setBevDisplayAndRelays()](setBevDisplayAndRelays())
+* [pttTriggerTX()](pttTriggerTX())
+* [setRxSetup()](setRxSetup())
+* [setBevSetup()](setBevSetup())
