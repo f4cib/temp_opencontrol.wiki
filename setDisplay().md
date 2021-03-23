@@ -4,6 +4,6 @@
 * byte row is used to know if we're in Rx row == 0 or in Tx row == 1
 
 ### Called by: 
-* setLabels(boolean regArry[], boolean mode) where regArry is propagated to setDisplay() and mode acts like row
+* [setLabels()](setLabels()) with (boolean regArry[], boolean mode) where regArry is propagated to setDisplay() and mode acts like row
 
 
